@@ -2,7 +2,7 @@
 //
 #include <windows.h>
 
-101 ICON "111.ico"
+101 ICON "icon.ico"
 
 //
 // Version

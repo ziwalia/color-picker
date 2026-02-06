@@ -1,0 +1,53 @@
+# ColorPicker build artifacts
+ColorPicker/*.exe
+ColorPicker/*.obj
+ColorPicker/*.res
+ColorPicker/*.pch
+ColorPicker/*.pdb
+ColorPicker/*.ilk
+ColorPicker/*.manifest
+
+# ColorPicker Visual Studio files
+ColorPicker/.vs/
+ColorPicker/VC/
+ColorPicker/Debug/
+ColorPicker/Release/
+ColorPicker/x64/
+ColorPicker/ipch/
+ColorPicker/*.vcxproj
+ColorPicker/*.vcxproj.filters
+ColorPicker/*.sln
+ColorPicker/*.suo
+ColorPicker/*.user
+ColorPicker/*.userosscache
+ColorPicker/*.sln.docstates
+
+# ColorPicker generated files
+ColorPicker/nul
+ColorPicker/icon.ico
+ColorPicker/icon_raw.bin
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
