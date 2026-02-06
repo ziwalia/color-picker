@@ -1,0 +1,45 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="128" cy="128" r="120" fill="#2563EB" stroke="#1E40AF" stroke-width="4"/>
+
+  <!-- Eyedropper Tool -->
+  <g transform="translate(85, 60) rotate(45)">
+    <!-- Dropper Body -->
+    <rect x="30" y="0" width="30" height="100" rx="4" fill="#374151" stroke="#1F2937" stroke-width="2"/>
+
+    <!-- Dropper Tip -->
+    <path d="M 35 100 L 35 130 Q 45 140 55 130 L 55 100" fill="#374151" stroke="#1F2937" stroke-width="2"/>
+
+    <!-- Dropper Opening -->
+    <ellipse cx="45" cy="130" rx="10" ry="5" fill="#1F2937"/>
+
+    <!-- Color Inside Dropper (Rainbow Gradient) -->
+    <rect x="35" y="10" width="20" height="60" rx="2" fill="url(#rainbow)" opacity="0.8"/>
+
+    <!-- Highlight -->
+    <rect x="38" y="5" width="4" height="90" rx="2" fill="white" opacity="0.3"/>
+  </g>
+
+  <!-- Color Swatches -->
+  <g transform="translate(150, 150)">
+    <!-- Red -->
+    <rect x="0" y="0" width="25" height="25" rx="4" fill="#EF4444" stroke="#DC2626" stroke-width="2"/>
+    <!-- Green -->
+    <rect x="30" y="0" width="25" height="25" rx="4" fill="#22C55E" stroke="#16A34A" stroke-width="2"/>
+    <!-- Blue -->
+    <rect x="0" y="30" width="25" height="25" rx="4" fill="#3B82F6" stroke="#2563EB" stroke-width="2"/>
+    <!-- Yellow -->
+    <rect x="30" y="30" width="25" height="25" rx="4" fill="#EAB308" stroke="#CA8A04" stroke-width="2"/>
+  </g>
+
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF4444;stop-opacity:1" />
+      <stop offset="25%" style="stop-color:#EAB308;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#22C55E;stop-opacity:1" />
+      <stop offset="75%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

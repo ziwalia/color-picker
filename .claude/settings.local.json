@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(where:*)",
+      "Bash(cmd:*)",
+      "Bash(\"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2019\\\\Community\\\\VC\\\\Auxiliary\\\\Build\\\\vcvars64.bat\")",
+      "Bash(cl.exe:*)",
+      "Bash(dir:*)",
+      "Bash(start /wait cmd /c compile.bat)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
